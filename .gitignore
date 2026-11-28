@@ -1,0 +1,6 @@
+sdk/
+*.zip
+build/
+.gradle/
+local.properties
+.github/
